@@ -1,0 +1,3 @@
+protocol NoteProtocol: CanvasUnit {
+    func willRemove()
+}
